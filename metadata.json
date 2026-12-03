@@ -1,0 +1,6 @@
+{
+  "name": "Ôn thi Phương tiện dạy học hiện đại",
+  "description": "Ứng dụng ôn thi chủ động 6 câu hỏi học phần Phương tiện dạy học hiện đại với sơ đồ tư duy, flashcard Leitner và tự kiểm tra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
